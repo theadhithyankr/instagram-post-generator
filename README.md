@@ -1,65 +1,14 @@
-<div align="center">
+# Poetry Canvas · Instagram Post Generator
 
-# Instagram Post Generator
+React design tool for turning quotes and poetry into styled, downloadable Instagram graphics.
 
-Tool for generating Instagram post content or visuals.
+[Open the project](https://post-generator-insta.vercel.app)
 
-![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+Create a shareable graphic from a quote or poem, style it in the React editor, and export the rendered design as an image.
 
-[Repository](https://github.com/theadhithyankr/instagram-post-generator)
+## Run locally
 
-</div>
-
-## Overview
-
-Instagram Post Generator is a content generation project in the TheAdhithyanKR/instagram-post-generator repository. React post-design generator for creating downloadable styled quote or poetry graphics.
-
-The README was written from the repository contents, including its manifest files, source tree, and available project metadata. The primary manifest is `node_modules/.vite/deps/package.json`, and the commands below are taken from its scripts.
-
-## Key Features
-
-- Post-generation workflow for social content
-- Inputs organized around reusable creator prompts
-- Preview or output surface for generated content
-- Practical creator-tool concept
-
-## Tech Stack
-
-- Vite
-
-## Project Structure
-
-```text
-.
-|-- index.html
-|-- package.json
-|-- package-lock.json
-|-- postcss.config.js
-|-- README.md
-|-- src/App.jsx
-|-- src/index.css
-|-- src/main.jsx
-|-- tailwind.config.js
-|-- vercel.json
-|-- vite.config.js
+```sh
+npm ci
+npm run dev
 ```
-
-## Setup
-
-```bash
-cd node_modules\.vite\deps
-npm install
-npm test
-```
-
-## What This Project Demonstrates
-
-- Ability to turn a focused product idea into a working codebase
-- Practical use of the repository's chosen framework and tooling
-- Attention to deployable structure, repeatable setup, and portfolio-ready presentation
-- Project-specific implementation around content generation
-
-## Links
-
-- Repository: [https://github.com/theadhithyankr/instagram-post-generator](https://github.com/theadhithyankr/instagram-post-generator)
-- Live demo: [https://post-generator-insta.vercel.app](https://post-generator-insta.vercel.app)
